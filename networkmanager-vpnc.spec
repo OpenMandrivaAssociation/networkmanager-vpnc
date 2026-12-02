@@ -3,10 +3,10 @@
 Summary:	NetworkManager VPN integration for vpnc
 Name:		networkmanager-vpnc
 Version:	1.4.0
-Release:	1
+Release:	2
 License:	GPLv2+
 Group:		System/Base
-Url:		https://www.gnome.org/projects/NetworkManager/
+Url:		https://wiki.gnome.org/Projects/NetworkManager
 Source0:	http://ftp.gnome.org/pub/GNOME/sources/NetworkManager-vpnc/%{url_ver}/NetworkManager-vpnc-%{version}.tar.xz
 
 BuildRequires:	autoconf
